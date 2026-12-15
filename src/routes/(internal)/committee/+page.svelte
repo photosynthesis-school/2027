@@ -26,6 +26,7 @@
         alt="Prof. Dr. Anna Matuszyńska"
         width="526"
         height="656"
+        fetchpriority="high"
       />
       <div>
         <H1 color="primary">Prof. Dr. Anna Matuszyńska</H1>

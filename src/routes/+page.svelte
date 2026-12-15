@@ -16,6 +16,14 @@
 
 <svelte:head>
   <title>2027 Photosynthesis School</title>
+  <!-- Hero paints hero.jpg as a CSS background, which the preload scanner
+       can't discover; preload it at high priority since it is the LCP. -->
+  <link
+    rel="preload"
+    href={asset("hero.jpg")}
+    as="image"
+    fetchpriority="high"
+  />
 </svelte:head>
 
 <Navbar>
