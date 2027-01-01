@@ -78,7 +78,9 @@
     color: var(--color-bg);
     font-family: var(--font-sans);
     font-weight: 700;
-    font-size: 3rem;
+    /* Fluid below ~26rem so "Photosynthesis" (≈7.6em wide) fits narrow phones
+       instead of overflowing the hero's padding; 3rem from there up. */
+    font-size: clamp(2rem, 0.25rem + 10.5vw, 3rem);
     padding: 0;
     margin: 0 0 0.5rem 0;
     max-width: 30rem;
